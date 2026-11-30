@@ -1,12 +1,5 @@
 [
   {
-    "weekStartISO": "2026-10-19",
-    "weekEndISO": "2026-10-25",
-    "scheduled": 39,
-    "missed": 1,
-    "missRate": 2.6
-  },
-  {
     "weekStartISO": "2026-10-26",
     "weekEndISO": "2026-11-01",
     "scheduled": 50,
@@ -33,5 +26,12 @@
     "scheduled": 3,
     "missed": 2,
     "missRate": 66.7
+  },
+  {
+    "weekStartISO": "2026-11-23",
+    "weekEndISO": "2026-11-29",
+    "scheduled": 3,
+    "missed": 0,
+    "missRate": 0
   }
 ]
