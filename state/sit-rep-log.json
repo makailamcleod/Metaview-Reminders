@@ -5923,5 +5923,20 @@
     "replyRaw": null,
     "rawReplyText": null,
     "replyIsThreaded": null
+  },
+  {
+    "id": "529785685-u0948lj7jer",
+    "conversationId": 529785685,
+    "interviewerName": "Shyamal Buch",
+    "interviewerSlackId": "U0948LJ7JER",
+    "department": "Gem Import Team",
+    "eventName": "Luma & You",
+    "startTime": "2026-12-02 22:00:00+00:00",
+    "date": "Dec 2",
+    "channelId": "U0948LJ7JER",
+    "messageTs": "1796321533.224699",
+    "sentAt": "2026-12-03T18:12:17.000Z",
+    "reason": null,
+    "replyRaw": null
   }
 ]
