@@ -5938,5 +5938,35 @@
     "sentAt": "2026-12-03T18:12:17.000Z",
     "reason": null,
     "replyRaw": null
+  },
+  {
+    "id": "531838328-u09rd3tsjcf",
+    "conversationId": 531838328,
+    "interviewerName": "Zhifan Sang",
+    "interviewerSlackId": "U09RD3TSJCF",
+    "department": "Foundation Models",
+    "eventName": "Hardware Deep Dive",
+    "startTime": "2026-12-09 21:15:00+00:00",
+    "date": "Dec 9",
+    "channelId": "U09RD3TSJCF",
+    "messageTs": "1796926288.844959",
+    "sentAt": "2026-12-10T18:11:38.000Z",
+    "reason": null,
+    "replyRaw": null
+  },
+  {
+    "id": "531838328-u0bj4cupecs",
+    "conversationId": 531838328,
+    "interviewerName": "Nick Farn",
+    "interviewerSlackId": "U0BJ4CUPECS",
+    "department": "Foundation Models",
+    "eventName": "Hardware Deep Dive",
+    "startTime": "2026-12-09 21:15:00+00:00",
+    "date": "Dec 9",
+    "channelId": "U0BJ4CUPECS",
+    "messageTs": "1796926291.271179",
+    "sentAt": "2026-12-10T18:11:38.000Z",
+    "reason": null,
+    "replyRaw": null
   }
 ]
