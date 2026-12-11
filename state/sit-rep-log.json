@@ -5937,7 +5937,8 @@
     "messageTs": "1796321533.224699",
     "sentAt": "2026-12-03T18:12:17.000Z",
     "reason": null,
-    "replyRaw": null
+    "replyRaw": null,
+    "rawReplyText": null
   },
   {
     "id": "531838328-u09rd3tsjcf",
@@ -5951,8 +5952,8 @@
     "channelId": "U09RD3TSJCF",
     "messageTs": "1796926288.844959",
     "sentAt": "2026-12-10T18:11:38.000Z",
-    "reason": null,
-    "replyRaw": null
+    "reason": "other",
+    "replyRaw": "Hey, the interview is in-person lab interview so we don’t have meeting room or computer with us at that time"
   },
   {
     "id": "531838328-u0bj4cupecs",
@@ -5966,7 +5967,7 @@
     "channelId": "U0BJ4CUPECS",
     "messageTs": "1796926291.271179",
     "sentAt": "2026-12-10T18:11:38.000Z",
-    "reason": null,
-    "replyRaw": null
+    "reason": "other",
+    "replyRaw": "Hey we had the meeting in our robotics lab so there was no recording. I’ll provide my review in a bit."
   }
 ]
