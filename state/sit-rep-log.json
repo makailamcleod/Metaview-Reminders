@@ -5969,5 +5969,35 @@
     "sentAt": "2026-12-10T18:11:38.000Z",
     "reason": "other",
     "replyRaw": "Hey we had the meeting in our robotics lab so there was no recording. I’ll provide my review in a bit."
+  },
+  {
+    "id": "533904044-u09rd3tsjcf",
+    "conversationId": 533904044,
+    "interviewerName": "Zhifan Sang",
+    "interviewerSlackId": "U09RD3TSJCF",
+    "department": "Foundation Models",
+    "eventName": "Hardware Deep Dive",
+    "startTime": "2026-12-16 18:15:00+00:00",
+    "date": "Dec 16",
+    "channelId": "U09RD3TSJCF",
+    "messageTs": "1797531184.113909",
+    "sentAt": "2026-12-17T18:13:10.000Z",
+    "reason": null,
+    "replyRaw": null
+  },
+  {
+    "id": "533904044-u0bj4cupecs",
+    "conversationId": 533904044,
+    "interviewerName": "Nick Farn",
+    "interviewerSlackId": "U0BJ4CUPECS",
+    "department": "Foundation Models",
+    "eventName": "Hardware Deep Dive",
+    "startTime": "2026-12-16 18:15:00+00:00",
+    "date": "Dec 16",
+    "channelId": "U0BJ4CUPECS",
+    "messageTs": "1797531186.527539",
+    "sentAt": "2026-12-17T18:13:10.000Z",
+    "reason": null,
+    "replyRaw": null
   }
 ]
