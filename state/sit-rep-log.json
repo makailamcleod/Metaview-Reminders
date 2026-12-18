@@ -5982,8 +5982,8 @@
     "channelId": "U09RD3TSJCF",
     "messageTs": "1797531184.113909",
     "sentAt": "2026-12-17T18:13:10.000Z",
-    "reason": null,
-    "replyRaw": null
+    "reason": "other",
+    "replyRaw": "the interview was canceled"
   },
   {
     "id": "533904044-u0bj4cupecs",
@@ -5997,7 +5997,7 @@
     "channelId": "U0BJ4CUPECS",
     "messageTs": "1797531186.527539",
     "sentAt": "2026-12-17T18:13:10.000Z",
-    "reason": null,
-    "replyRaw": null
+    "reason": "other",
+    "replyRaw": "That interview got canceled for some reason"
   }
 ]
